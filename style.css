@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    background-color: #D6FF6B;
+    margin: 20px;
+    padding: 20px;
+}
+
+h1{
+    color: #5988FF;
+    text-align: center;
+}
+
+h1:hover {
+    animation: cambiar-color 3s infinite;
+}
+
+@keyframes cambiar-color {
+    0% { color: #5988FF; }
+    50% { color: #FF5733; }
+    100% { color: #5988FF; }
+}
+
+
+h2{
+    color: #5988FF;
+}
+
+p{
+    font-size: 16px;
+    line-height: 1.5;
+    color: black;
+}
+
+ul{
+    list-style-type: square;
+    padding-left: 20px;
+    color: black;
+}
+
+ul:hover {
+    color: #ba4ab5;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
